@@ -15,7 +15,7 @@ namespace engiin__toonii__mashin
 
         private void btnCalculate_Click(object sender, EventArgs e)
         {
-            
+
             if (!double.TryParse(txtNum1.Text, out double too1) ||
                 !double.TryParse(txtNum2.Text, out double too2))
             {
@@ -23,7 +23,7 @@ namespace engiin__toonii__mashin
                 return;
             }
 
-            
+
             string uildel = txtOp.Text;
             double hariu = 0;
 
@@ -54,8 +54,23 @@ namespace engiin__toonii__mashin
                 return;
             }
 
-            
+
             lblResult.Text = hariu.ToString();
+        }
+
+        private void тухайToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            MessageBox.Show(
+        "Энгийн тооны машин\nХувилбар: 1.0\nЗохиогч: Б.Дэлгэрмаа (M.IT24D030)",
+        "Программын тухай",
+        MessageBoxButtons.OK,
+        MessageBoxIcon.Information
+        );
+        }
+
+        private void гарахToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Application.Exit();
         }
     }
 }
